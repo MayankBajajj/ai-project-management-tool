@@ -1,0 +1,5 @@
+.project-layout__loading {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  padding: var(--space-6);
+}

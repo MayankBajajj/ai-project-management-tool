@@ -1,0 +1,107 @@
+.notification-bell {
+  position: relative;
+}
+
+.notification-bell__trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2);
+  border-radius: 999px;
+  color: var(--text-muted);
+}
+.notification-bell__trigger:hover {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+.notification-bell__badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background-color: var(--danger);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 999px;
+  min-width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.notification-bell__dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + var(--space-2));
+  width: 340px;
+  max-height: 420px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  z-index: 20;
+}
+
+.notification-bell__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+
+.notification-bell__header button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--secondary);
+}
+
+.notification-bell__list {
+  overflow-y: auto;
+}
+
+.notification-bell__empty {
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.notification-bell__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.notification-bell__item:hover {
+  background-color: var(--background);
+}
+.notification-bell__item.unread {
+  background-color: var(--primary-light);
+}
+
+.notification-bell__item-body {
+  flex: 1;
+  min-width: 0;
+}
+.notification-bell__item-body p {
+  font-size: var(--font-size-sm);
+}
+
+.notification-bell__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--secondary);
+  margin-top: 6px;
+  flex-shrink: 0;
+}

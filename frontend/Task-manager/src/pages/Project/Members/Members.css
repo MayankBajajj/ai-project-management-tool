@@ -1,0 +1,51 @@
+.members-page__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-5);
+}
+
+.members-page__list {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-2);
+}
+
+.member-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+}
+.member-row:hover {
+  background-color: var(--background);
+}
+
+.member-row__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.member-row__info p {
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.member-row__role-select {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-sm);
+  background-color: var(--surface);
+}
+
+.member-row__remove {
+  color: var(--text-subtle);
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+}
+.member-row__remove:hover {
+  background-color: var(--danger-light);
+  color: var(--danger);
+}

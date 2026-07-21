@@ -1,0 +1,13 @@
+{
+  "name": "projectmanagent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dev orchestration for the AI-Powered Project Management Tool (backend + frontend)",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend/Task-manager\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend/Task-manager"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

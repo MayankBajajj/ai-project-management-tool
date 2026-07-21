@@ -1,0 +1,69 @@
+:root {
+  /* Colors */
+  --primary: #611f69;
+  --primary-hover: #4a1750;
+  --primary-light: #f3e8f5;
+  --secondary: #1264a3;
+  --secondary-light: #e8f2fa;
+  --background: #f8f8f8;
+  --surface: #ffffff;
+  --text: #1d1c1d;
+  --text-muted: #616061;
+  --text-subtle: #8a8a8a;
+  --border: #e5e5e5;
+  --success: #2b8a3e;
+  --success-light: #e6f6ea;
+  --warning: #b8860b;
+  --warning-light: #fdf3d9;
+  --danger: #d1293d;
+  --danger-light: #fbe9eb;
+
+  /* Radius & shadow */
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Typography */
+  --font-display: "Poppins", "Segoe UI", sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+
+  /* Motion */
+  --transition-fast: 120ms ease;
+  --transition: 200ms ease;
+
+  /* Layout */
+  --sidebar-width: 264px;
+  --sidebar-width-collapsed: 76px;
+  --navbar-height: 64px;
+}
+
+[data-theme="dark"] {
+  --background: #1a1d21;
+  --surface: #222529;
+  --text: #f6f6f6;
+  --text-muted: #ababad;
+  --text-subtle: #7c7c7d;
+  --border: #35373a;
+  --primary-light: #3a1f40;
+  --secondary-light: #12283a;
+  --success-light: #12301a;
+  --warning-light: #3a2e0d;
+  --danger-light: #3a1418;
+}

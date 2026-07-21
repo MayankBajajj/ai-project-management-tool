@@ -1,0 +1,35 @@
+.new-dm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.new-dm__search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.new-dm__search svg {
+  position: absolute;
+  left: var(--space-3);
+  color: var(--text-subtle);
+}
+.new-dm__search .input-field__control {
+  padding-left: var(--space-7);
+}
+
+.new-dm__results {
+  max-height: 260px;
+  overflow-y: auto;
+}
+.new-dm__results li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-1);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+.new-dm__results li:hover {
+  background-color: var(--background);
+}

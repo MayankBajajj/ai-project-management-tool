@@ -1,0 +1,57 @@
+.message-bubble {
+  display: flex;
+  gap: var(--space-2);
+  max-width: 70%;
+}
+
+.message-bubble--own {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message-bubble__content-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.message-bubble--own .message-bubble__content-wrap {
+  align-items: flex-end;
+}
+
+.message-bubble__sender {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-left: var(--space-1);
+}
+
+.message-bubble__bubble {
+  background-color: var(--background);
+  border-radius: var(--radius);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+  overflow-wrap: anywhere;
+}
+.message-bubble--own .message-bubble__bubble {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.message-bubble__image {
+  max-width: 220px;
+  border-radius: var(--radius-sm);
+  margin-top: 4px;
+}
+
+.message-bubble__file {
+  display: block;
+  font-size: var(--font-size-xs);
+  text-decoration: underline;
+  margin-top: 4px;
+}
+
+.message-bubble__time {
+  font-size: 10px;
+  color: var(--text-subtle);
+  margin: 0 var(--space-1);
+}

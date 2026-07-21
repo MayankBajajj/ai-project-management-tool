@@ -1,0 +1,18 @@
+.activity-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.activity-timeline__item {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.activity-timeline__content p {
+  font-size: var(--font-size-sm);
+}
+
+.activity-timeline__content span {
+  font-size: var(--font-size-xs);
+}

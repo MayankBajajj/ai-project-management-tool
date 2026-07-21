@@ -1,0 +1,18 @@
+.board__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-5);
+}
+
+.board__columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: var(--space-4);
+}
+
+@media (max-width: 900px) {
+  .board__columns {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+uploads/
+dist/
+build/
+*.log
+
+# Personal study/reference material — not part of the shipped app, kept out of
+# the public repo intentionally (see CLAUDE.md's documentation rule).
+CLAUDE.md
+documentation/
+Project_Documentation.pdf
+
+# Local Claude Code tooling config, not project code
+.claude/

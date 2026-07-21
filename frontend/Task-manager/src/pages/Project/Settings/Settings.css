@@ -1,0 +1,24 @@
+.project-settings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 520px;
+}
+
+.project-settings__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.project-settings__danger {
+  border-color: var(--danger-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.project-settings__confirm {
+  display: flex;
+  gap: var(--space-2);
+}

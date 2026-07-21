@@ -1,0 +1,68 @@
+.comment-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.comment-section__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+}
+
+.comment-section__composer {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-3);
+  position: relative;
+}
+
+.comment-section__input-wrap {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-end;
+}
+
+.comment-section__input-wrap textarea {
+  flex: 1;
+  resize: vertical;
+}
+
+.comment-section__replying-to {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--background);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-xs);
+  margin-bottom: var(--space-2);
+}
+
+.comment-section__mentions {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  max-height: 180px;
+  overflow-y: auto;
+  min-width: 200px;
+  margin-bottom: var(--space-1);
+}
+
+.comment-section__mentions li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+.comment-section__mentions li:hover {
+  background-color: var(--background);
+}

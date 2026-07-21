@@ -1,0 +1,35 @@
+.chat-page {
+  display: flex;
+  height: calc(100vh - var(--navbar-height));
+  margin: calc(var(--space-6) * -1);
+  background-color: var(--surface);
+}
+
+@media (max-width: 768px) {
+  .chat-page {
+    margin: calc(var(--space-4) * -1);
+    height: calc(100vh - var(--navbar-height));
+  }
+
+  /* Master-detail on narrow screens: show the conversation list OR the active
+     conversation, never both stacked (which just looked broken — the list kept
+     its fixed desktop width with nothing filling the rest of the row/column). */
+  .conversation-list {
+    width: 100%;
+  }
+  .chat-page--conversation-active .conversation-list {
+    display: none;
+  }
+  .chat-page:not(.chat-page--conversation-active) .chat-window--empty {
+    display: none;
+  }
+}
+
+.chat-window--empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--text-subtle);
+}

@@ -1,0 +1,103 @@
+.conversation-list {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.conversation-list__header {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+
+.conversation-list__section {
+  padding: var(--space-3);
+}
+
+.conversation-list__label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-2);
+}
+
+.conversation-list__label {
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-subtle);
+  padding: var(--space-2) var(--space-2);
+}
+
+.conversation-list__new-dm {
+  color: var(--text-subtle);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+.conversation-list__new-dm:hover {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+.conversation-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  text-align: left;
+}
+.conversation-list__item:hover {
+  background-color: var(--background);
+}
+.conversation-list__item.active {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.conversation-list__name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.conversation-list__badge {
+  background-color: var(--danger);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 999px;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+}
+
+.conversation-list__avatar-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.conversation-list__online-dot {
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  color: var(--success);
+  background-color: var(--surface);
+  border-radius: 50%;
+}
+
+.conversation-list__empty {
+  padding: var(--space-2);
+  font-size: var(--font-size-xs);
+}

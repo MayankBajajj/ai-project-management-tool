@@ -1,0 +1,30 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-layout__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout__content {
+  flex: 1;
+  padding: var(--space-6);
+}
+
+@media (max-width: 768px) {
+  .app-layout__content {
+    padding: var(--space-4);
+  }
+
+  /* Sidebar.css switches to position:fixed at this breakpoint, which removes it
+     from normal flow — without this, the fixed rail simply overlapped the main
+     content instead of sitting beside it (a real bug, found by actually taking a
+     mobile-viewport screenshot rather than assuming the flexbox layout still held). */
+  .app-layout__main {
+    margin-left: var(--sidebar-width-collapsed);
+  }
+}

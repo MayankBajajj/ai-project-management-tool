@@ -1,0 +1,75 @@
+.comment-item {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.comment-item--reply {
+  margin-top: var(--space-3);
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--border);
+}
+
+.comment-item__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.comment-item__meta {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.comment-item__edited {
+  font-size: var(--font-size-xs);
+  color: var(--text-subtle);
+  font-style: italic;
+}
+
+.comment-item__content {
+  font-size: var(--font-size-sm);
+  margin-top: var(--space-1);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.comment-item__mention {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 0 4px;
+  font-weight: 600;
+}
+
+.comment-item__actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.comment-item__actions button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--text-subtle);
+}
+.comment-item__actions button:hover {
+  color: var(--text);
+}
+.comment-item__danger:hover {
+  color: var(--danger) !important;
+}
+
+.comment-item__edit {
+  margin-top: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.comment-item__edit-actions {
+  display: flex;
+  gap: var(--space-2);
+}
